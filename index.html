@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chonky Possum ($POSSUM)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: playful, sleepy, a little smug. IDEA: a late-night nature-doc title card for a possum that refuses to move.
+   PICTURE: the round Chonky logo, big, in a soft green spotlight with Zzz drifting off it.
+   COLOUR+TYPE: night ink #141217, possum pink #f7a8c4, chart green #3ff28c. Fredoka for titles, Nunito for text.
+   LAYOUT: sticky nav, hero with countdown, story, how-to-buy steps, meme strip, safety, footer. */
+:root{color-scheme:dark;--bg:#141217;--bg2:#1c1a21;--card:#232029;--ink:#f4f1f6;--mute:#b3aebb;--pink:#f7a8c4;--green:#3ff28c;--line:#34303c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,5vw,48px)}
+a{color:inherit}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font:600 17px Fredoka,sans-serif;text-decoration:none;border:2px solid var(--green);color:var(--green);cursor:pointer;background:none}
+.btn.solid{background:var(--green);color:#0d1a12}
+.btn:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:rgba(20,18,23,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:10px max(5vw,16px)}
+nav .logo{display:flex;align-items:center;gap:10px;font:700 20px Fredoka,sans-serif;text-decoration:none;margin-right:auto}
+nav .logo img{width:36px;height:36px;border-radius:50%}
+nav .links{display:flex;gap:18px;flex-wrap:wrap}
+nav .links a{text-decoration:none;color:var(--mute);font-weight:600}
+nav .links a:hover{color:var(--ink)}
+@media(max-width:600px){nav .links{display:none}}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><img src="main.jpg" alt="">Chonky Possum</a>
+  <div class="links"><a href="/arcade/">Arcade 🕹️</a><a href="#contest">Contest</a><a href="#story">Story</a><a href="#buy">How to buy</a><a href="#memes">Memes</a><a href="#safety">Stay safe</a></div>
+  <a class="btn solid" href="https://t.me/chonkypossum">Join the Mischief</a>
+</div></nav>
+
+<style>
+.hero{background:radial-gradient(60% 70% at 72% 45%,rgba(63,242,140,.16),transparent 70%),var(--bg)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(48px,8vw,92px)}
+.hero h1 span{color:var(--pink)}
+.tag{font:600 clamp(22px,3vw,30px) Fredoka,sans-serif;color:var(--green);margin:14px 0 10px}
+.hero p.lead{color:var(--mute);max-width:34em;margin:0 0 22px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.art{position:relative;aspect-ratio:1;max-width:520px;width:100%;justify-self:center}
+.art img{width:100%;height:100%;border-radius:50%;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 10px rgba(63,242,140,.08)}
+.z{position:absolute;font:700 34px Fredoka,sans-serif;color:var(--pink);opacity:0;animation:zz 4.5s infinite}
+.z:nth-of-type(2){right:14%;top:12%}.z:nth-of-type(3){right:4%;top:2%;font-size:44px;animation-delay:1.5s}.z:nth-of-type(4){right:22%;top:-4%;font-size:26px;animation-delay:3s}
+@keyframes zz{0%{opacity:0;transform:translateY(16px)}30%{opacity:1}100%{opacity:0;transform:translateY(-36px)}}
+.count{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 8px}
+.count div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px 14px;min-width:76px;text-align:center}
+.count b{display:block;font:700 clamp(28px,4vw,38px) Fredoka,sans-serif;font-variant-numeric:tabular-nums}
+.count small{color:var(--mute);font-size:13px}
+.when{color:var(--mute);font-size:15px;margin:0}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.art{order:-1;max-width:340px}}
+</style>
+<header class="band hero" id="top"><div class="wrap">
+  <div>
+    <h1>Chonky Possum <span>$POSSUM</span></h1>
+    <p class="tag">Play dead. Never sell.</p>
+    <p class="lead">A very round possum on Solana who goes limp at the first red candle and doesn't move until it's over. No roadmap, no promises, just memes and a community that doesn't sell.</p>
+    <div class="cta">
+      <a class="btn solid" href="https://t.me/chonkypossum">Telegram</a>
+      <a class="btn" href="https://x.com/CHONKYPOSSUM0">Follow on X</a>
+    </div>
+    <div class="count" id="count" aria-live="polite">
+      <div><b id="d">--</b><small>days</small></div><div><b id="h">--</b><small>hours</small></div><div><b id="m">--</b><small>min</small></div><div><b id="s">--</b><small>sec</small></div>
+    </div>
+    <p class="when" id="when">Chonky wakes up Sunday, Dec 13 at 7:00 PM CT on pump.fun</p>
+  </div>
+  <div class="art"><img src="main.jpg" alt="Chonky Possum logo: a round grey possum lying on its back with X eyes"><span class="z">z</span><span class="z">Z</span><span class="z">z</span></div>
+</div></header>
+
+<style>
+.ca{background:var(--bg2);border-block:1px solid var(--line)}
+.ca .wrap{display:flex;gap:16px 24px;align-items:center;flex-wrap:wrap}
+.ca h3{font-size:22px}
+.ca code{flex:1 1 320px;background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:14px 16px;font:600 15px ui-monospace,Menlo,monospace;color:var(--mute);overflow-wrap:anywhere}
+.ca p{width:100%;margin:0;color:var(--mute);font-size:15px}
+</style>
+<section class="band ca" style="padding-block:28px"><div class="wrap">
+  <h3>Contract address</h3>
+  <code id="caText">Drops Dec 13 at 7:00 PM CT</code>
+  <button class="btn" id="copy" disabled>Copy</button>
+  <p>The only real CA is the one posted here, on <a href="https://x.com/CHONKYPOSSUM0">@CHONKYPOSSUM0</a> and in our Telegram at launch. Anything before that is fake.</p>
+</div></section>
+
+<style>
+.contest{background:radial-gradient(70% 90% at 15% 50%,rgba(247,168,196,.16),transparent 70%),var(--bg)}
+.contest .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.badge{display:inline-block;background:var(--pink);color:#2a1220;font:700 15px Fredoka,sans-serif;border-radius:999px;padding:6px 14px;margin-bottom:14px}
+.contest p{color:var(--mute);max-width:36em}
+.podium{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:20px 0 6px;max-width:460px}
+.podium div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px}
+.podium div:first-child{border-color:var(--green)}
+.podium small{display:block;color:var(--mute);font:600 14px Fredoka,sans-serif}
+.podium b{font:700 clamp(22px,3.2vw,30px) Fredoka,sans-serif;color:var(--green);white-space:nowrap}
+.rules{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.rules li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;color:var(--mute)}
+.rules li b{color:var(--ink)}
+@media(max-width:760px){.contest .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band contest" id="contest"><div class="wrap">
+  <div>
+    <span class="badge">Dec 5 – Dec 10</span>
+    <h2>Chonky Meme Contest</h2>
+    <p>Make the best Chonky Possum meme and win. Funny beats fancy: a phone screenshot with a good caption counts.</p>
+    <div class="podium">
+      <div><small>1st</small><b>0.1 SOL</b></div>
+      <div><small>2nd</small><b>0.06 SOL</b></div>
+      <div><small>3rd</small><b>0.04 SOL</b></div>
+    </div>
+    <p style="margin-top:6px">Plus the 1st place meme gets posted on <a href="https://x.com/CHONKYPOSSUM0">@CHONKYPOSSUM0</a>.</p>
+  </div>
+  <ul class="rules">
+    <li><b>How to enter:</b> follow <a href="https://x.com/CHONKYPOSSUM0">@CHONKYPOSSUM0</a> on X, then post your meme tagging us with #ChonkyMemeContest, or drop it in our <a href="https://t.me/chonkypossum">Telegram group</a>. You must follow on X to win.</li>
+    <li><b>Free to enter.</b> No purchase needed. One entry per person.</li>
+    <li><b>Winners:</b> top 3 picked by the team and announced in Telegram and on X after Dec 10.</li>
+    <li><b>No DMs, ever.</b> We will never DM you to "claim" a prize. Anyone who does is a scammer.</li>
+  </ul>
+</div></section>
+
+<style>
+.story .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.story p{color:var(--mute);margin:16px 0 0;max-width:36em}
+.story img{width:100%;border-radius:24px;border:1px solid var(--line)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:26px}
+.facts div{background:var(--card);border-radius:16px;padding:14px}
+.facts b{display:block;font:700 22px Fredoka,sans-serif;color:var(--green)}
+.facts span{font-size:14px;color:var(--mute)}
+@media(max-width:760px){.story .wrap{grid-template-columns:1fr}.facts{grid-template-columns:1fr}}
+</style>
+<section class="band story" id="story"><div class="wrap">
+  <div>
+    <h2>The legend of Chonky</h2>
+    <p>Chonky ate an entire bag of cat food. He got too round to run. So he learned the oldest trick in the possum book: flop over, tongue out, wait it out.</p>
+    <p>Possums have been playing dead for about 70 million years. Dips come and go. The possum is still here. Chonky brings that energy to every chart.</p>
+    <div class="facts">
+      <div><b>Solana</b><span>launching on pump.fun</span></div>
+      <div><b>Fair launch</b><span>no presale, no whitelist</span></div>
+      <div><b>Community</b><span>the Mischief runs the show</span></div>
+    </div>
+  </div>
+  <img src="post-70m.jpg" alt="Chonky meme: 70 million years of practice">
+</div></section>
+
+<style>
+.buy{background:var(--bg2)}
+.steps{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:s}
+.steps li{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--pink);color:#2a1220;font:700 20px Fredoka,sans-serif;margin-bottom:12px}
+.steps h3{font-size:21px;margin-bottom:6px}
+.steps p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="band buy" id="buy"><div class="wrap">
+  <h2>How to get $POSSUM</h2>
+  <ol class="steps">
+    <li><h3>Get a wallet</h3><p>Download Phantom (or any Solana wallet) from its official site or app store. Never share your seed phrase with anyone.</p></li>
+    <li><h3>Add some SOL</h3><p>Buy SOL on an exchange and send it to your wallet. Keep a little extra for fees.</p></li>
+    <li><h3>Open pump.fun</h3><p>Go to pump.fun and connect your wallet. Turn on Telegram notifications so you don't miss launch.</p></li>
+    <li><h3>Paste the real CA</h3><p>At 7:00 PM CT on Dec 13, copy the CA from this page, X or Telegram, paste it into pump.fun and swap.</p></li>
+  </ol>
+</div></section>
+
+<style>
+.memes h2{margin-bottom:24px}
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.strip figure{flex:0 0 min(78vw,340px);margin:0;scroll-snap-align:start}
+.strip img{width:100%;aspect-ratio:1;border-radius:20px;border:1px solid var(--line);display:block}
+.strip figcaption{color:var(--mute);font-size:14px;margin-top:8px}
+.arrows{display:flex;gap:10px;margin-top:12px}
+</style>
+<section class="band" id="arcade"><div class="wrap" style="text-align:center">
+  <h2>Chonky Arcade 🕹️</h2>
+  <p style="max-width:560px;margin:8px auto 18px">Five free mini games: Play Dead, Chonky Dash, Dumpster Dive, HODL Button and Whack-a-Jeet. Beat your best, then share your score on X.</p>
+  <a class="btn solid" href="/arcade/">Play now</a>
+</div></section>
+<section class="band memes" id="memes"><div class="wrap">
+  <h2>Possum paws, undefeated</h2>
+  <div class="strip" id="strip" tabindex="0" aria-label="Chonky memes"></div>
+  <div class="arrows"><button class="btn" id="prev" aria-label="Previous meme">←</button><button class="btn" id="next" aria-label="Next meme">→</button></div>
+</div></section>
+
+<style>
+.safe{background:var(--bg2)}
+.safe .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px)}
+.safe ul{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.safe li{background:var(--card);border-left:4px solid var(--pink);border-radius:12px;padding:14px 16px;color:var(--mute)}
+.safe li b{color:var(--ink)}
+@media(max-width:760px){.safe .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band safe" id="safety"><div class="wrap">
+  <div><h2>Stay safe in the Mischief</h2><p style="color:var(--mute)">Scammers love launch week. Chonky plays dead; you shouldn't play dumb.</p></div>
+  <ul>
+    <li><b>Admins will never DM you first.</b> Block and report anyone who does, even if they use our name or logo.</li>
+    <li><b>No one needs your seed phrase.</b> Not support, not admins, not a "verification bot".</li>
+    <li><b>Ignore CAs posted by randoms.</b> Fake $POSSUM coins will appear. Only trust the CA from official links.</li>
+    <li><b>Only spend what you can lose.</b> Memecoins are extremely risky and can go to zero.</li>
+  </ul>
+</div></section>
+
+<style>
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+footer .so{display:flex;gap:12px;flex-wrap:wrap}
+footer small{display:block;width:100%;color:var(--mute);font-size:13px;line-height:1.5}
+</style>
+<footer class="band" style="padding-block:36px"><div class="wrap">
+  <a class="logo" href="#top" style="display:flex;align-items:center;gap:10px;font:700 22px Fredoka,sans-serif;text-decoration:none"><img src="main.jpg" alt="" style="width:44px;height:44px;border-radius:50%">$POSSUM</a>
+  <div class="so">
+    <a class="btn" href="https://x.com/CHONKYPOSSUM0">X</a>
+    <a class="btn" href="https://t.me/chonkypossum">Telegram</a>
+    <a class="btn" href="https://x.com/i/chat/group_join/g2128708855248933100/ZFk02h7Oxr">X group chat</a>
+  </div>
+  <small>$POSSUM is a memecoin made for fun, with no intrinsic value, no team allocation and no expectation of financial return. Nothing on this site is financial advice. Do your own research.</small>
+</div></footer>
+
+<script>
+{
+  const CA = ""; // paste the contract address here at launch
+  const launch = Date.UTC(2026, 11, 14, 1, 0, 0); // Dec 13 2026, 7:00 PM CT
+  const pad = n => String(n).padStart(2, "0");
+  const el = id => document.getElementById(id);
+  const tick = () => {
+    let t = Math.max(0, launch - Date.now());
+    if (t === 0) { el("when").textContent = "Chonky is awake. Grab the CA below and head to pump.fun."; }
+    const d = Math.floor(t / 864e5); t -= d * 864e5;
+    const h = Math.floor(t / 36e5); t -= h * 36e5;
+    const m = Math.floor(t / 6e4); t -= m * 6e4;
+    el("d").textContent = d; el("h").textContent = pad(h); el("m").textContent = pad(m); el("s").textContent = pad(Math.floor(t / 1e3));
+  };
+  tick(); setInterval(tick, 1000);
+
+  const copy = el("copy");
+  if (CA) { el("caText").textContent = CA; el("caText").style.color = "var(--green)"; copy.disabled = false; }
+  copy.addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(CA); copy.textContent = "Copied"; } catch (e) { copy.textContent = "Select it"; }
+    setTimeout(() => copy.textContent = "Copy", 1800);
+  });
+
+  const memes = [
+    ["crash-1.jpg", "Bitcoin crashes. Chonky was already lying down"],
+    ["crash-2.jpg", "Traders vs Chonky during a dump"],
+    ["crash-3.jpg", "Not dead. Just holding"],
+    ["crash-4.jpg", "Chonky's trading strategy"],
+    ["meme-dip.jpg", "When the chart dips"],
+    ["meme-pump.jpg", "When $POSSUM pumps"],
+    ["meme-3am.jpg", "Checking the wallet at 3am"],
+    ["post-paws.jpg", "Diamond hands: overrated"],
+    ["post-70m.jpg", "70 million years of practice"]
+  ];
+  const strip = el("strip");
+  strip.innerHTML = memes.map(([src, cap]) => `<figure><img src="${src}" alt="${cap}" loading="lazy"><figcaption>${cap}</figcaption></figure>`).join("");
+  const step = dir => strip.scrollBy({ left: dir * (strip.firstElementChild.offsetWidth + 16), behavior: "smooth" });
+  el("prev").addEventListener("click", () => step(-1));
+  el("next").addEventListener("click", () => step(1));
+  strip.addEventListener("keydown", e => { if (e.key === "ArrowRight") step(1); if (e.key === "ArrowLeft") step(-1); });
+}
+</script>
+</body>
+</html>
