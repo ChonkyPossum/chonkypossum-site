@@ -40,7 +40,7 @@ nav .links a:hover{color:var(--ink)}
 </style>
 <nav><div class="wrap">
   <a class="logo" href="#top"><img src="main.jpg" alt="">Chonky Possum</a>
-  <div class="links"><a href="/arcade/">Arcade 🕹️</a><a href="#contest">Contest</a><a href="#story">Story</a><a href="#buy">How to buy</a><a href="#memes">Memes</a><a href="#safety">Stay safe</a></div>
+  <div class="links"><a href="/arcade/">Arcade 🕹️</a><a href="#contest">Contests</a><a href="#story">Story</a><a href="#buy">How to buy</a><a href="#memes">Memes</a><a href="#safety">Stay safe</a></div>
   <a class="btn solid" href="https://t.me/chonkypossum">Join the Mischief</a>
 </div></nav>
 
@@ -125,10 +125,78 @@ nav .links a:hover{color:var(--ink)}
   <ul class="rules">
     <li><b>How to enter:</b> follow <a href="https://x.com/CHONKYPOSSUM0">@CHONKYPOSSUM0</a> on X, then post your meme tagging us with #ChonkyMemeContest, or drop it in our <a href="https://t.me/chonkypossum">Telegram group</a>. You must follow on X to win.</li>
     <li><b>Free to enter.</b> No purchase needed. One entry per person.</li>
-    <li><b>Winners:</b> top 3 picked by the team and announced in Telegram and on X after Dec 10.</li>
+    <li><b>Ends Thu Dec 10 at midnight CT.</b> Top 3 picked by the team and announced Fri Dec 11 at 12 PM CT in Telegram and on X.</li>
     <li><b>No DMs, ever.</b> We will never DM you to "claim" a prize. Anyone who does is a scammer.</li>
   </ul>
 </div></section>
+
+<style>
+.invite{background:radial-gradient(70% 90% at 85% 50%,rgba(63,242,140,.12),transparent 70%),var(--bg2)}
+.invite .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:start}
+.invite p{color:var(--mute);max-width:36em}
+.ends{display:flex;gap:8px;margin:18px 0 4px;flex-wrap:wrap}
+.ends div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 12px;text-align:center;min-width:64px}
+.ends b{display:block;font:700 26px Fredoka,sans-serif;color:var(--pink);font-variant-numeric:tabular-nums}
+.ends small{color:var(--mute);font-size:13px}
+.lb{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px}
+.lb h3{font-size:22px;display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.lb h3 small{font:600 13px Nunito,sans-serif;color:var(--mute)}
+.lb ol{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:6px}
+.lb li{display:grid;grid-template-columns:34px minmax(0,1fr) auto;align-items:center;gap:10px;padding:9px 12px;border-radius:12px;background:var(--bg2)}
+.lb li:nth-child(-n+3){background:rgba(63,242,140,.10);border:1px solid rgba(63,242,140,.35)}
+.lb .rk{font:700 17px Fredoka,sans-serif;color:var(--mute)}
+.lb li:nth-child(-n+3) .rk{color:var(--green)}
+.lb .nm{font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lb .ct{font:700 17px Fredoka,sans-serif;font-variant-numeric:tabular-nums}
+.lb .note{margin:14px 2px 0;font-size:14px;color:var(--mute)}
+@media(max-width:760px){.invite .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band invite" id="invite"><div class="wrap">
+  <div>
+    <span class="badge">Dec 7 – Dec 10</span>
+    <h2>Invite Contest</h2>
+    <p>Bring real people into the Mischief. The top 3 inviters split a $30 prize pool.</p>
+    <div class="podium">
+      <div><small>1st</small><b>$15</b></div>
+      <div><small>2nd</small><b>$10</b></div>
+      <div><small>3rd</small><b>$5</b></div>
+    </div>
+    <p style="margin:18px 0 0"><b style="color:var(--ink)">Ends Thu Dec 10 at midnight CT</b> · winners announced Fri Dec 11 at 12 PM CT</p>
+    <div class="ends" id="ends" aria-label="Time left in the invite contest">
+      <div><b id="ed">0</b><small>days</small></div><div><b id="eh">00</b><small>hrs</small></div><div><b id="em">00</b><small>min</small></div><div><b id="es">00</b><small>sec</small></div>
+    </div>
+    <ul class="rules" style="margin-top:18px">
+      <li><b>How to enter:</b> join our <a href="https://t.me/chonkypossum">Telegram</a>, get your personal invite link from the invite bot, and share it.</li>
+      <li><b>Only real invites count.</b> Before payout every invite is checked: still in the group, has sent a real message, and is not a bot or empty account.</li>
+    </ul>
+  </div>
+  <div class="lb">
+    <h3>Top 10 inviters <small id="lbup">updated Dec 9, 5:25 PM CT</small></h3>
+    <ol id="lbl"><li><span class="rk">1</span><span class="nm">@leoni100</span><span class="ct">132</span></li><li><span class="rk">2</span><span class="nm">@druid_17</span><span class="ct">122</span></li><li><span class="rk">3</span><span class="nm">@Demonium12</span><span class="ct">117</span></li><li><span class="rk">4</span><span class="nm">@Mazter_shifu</span><span class="ct">81</span></li><li><span class="rk">5</span><span class="nm">@Oxraistar</span><span class="ct">79</span></li><li><span class="rk">6</span><span class="nm">@Garri564</span><span class="ct">62</span></li><li><span class="rk">7</span><span class="nm">@Lisa_Flori</span><span class="ct">56</span></li><li><span class="rk">8</span><span class="nm">@PYTHOtmx</span><span class="ct">47</span></li><li><span class="rk">9</span><span class="nm">@Iamstill_tenz</span><span class="ct">47</span></li><li><span class="rk">10</span><span class="nm">@Jigg_s</span><span class="ct">44</span></li></ol>
+    <p class="note">Raw counts from our Telegram invite bot. Final standings can change after the bot and spam check.</p>
+    <a class="btn solid" style="margin-top:14px" href="https://t.me/chonkypossum">Join the Telegram</a>
+  </div>
+</div></section>
+<script>
+(function(){
+  var end=Date.UTC(2026,11,11,6,0,0);
+  function pad(n){return (n<10?'0':'')+n}
+  function tick(){var t=Math.max(0,end-Date.now());var d=Math.floor(t/864e5),h=Math.floor(t/36e5)%24,m=Math.floor(t/6e4)%60,s=Math.floor(t/1e3)%60;
+    document.getElementById('ed').textContent=d;document.getElementById('eh').textContent=pad(h);document.getElementById('em').textContent=pad(m);document.getElementById('es').textContent=pad(s);
+    if(!t){document.getElementById('ends').innerHTML='<div style="padding:10px 14px"><b style="font-size:20px">Contest closed</b><small>checking invites now</small></div>';return}
+    setTimeout(tick,1000)}
+  tick();
+  fetch('/contest.json?v='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(j){
+    if(!j||!j.top)return;
+    var ol=document.getElementById('lbl');ol.innerHTML='';
+    j.top.slice(0,10).forEach(function(x,i){var li=document.createElement('li');
+      li.innerHTML='<span class="rk"></span><span class="nm"></span><span class="ct"></span>';
+      li.children[0].textContent=i+1;li.children[1].textContent='@'+x[0];li.children[2].textContent=x[1];ol.appendChild(li)});
+    if(j.updated)document.getElementById('lbup').textContent='updated '+j.updated;
+  }).catch(function(){});
+})();
+</script>
+
 
 <style>
 .story .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
